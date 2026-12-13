@@ -3,11 +3,11 @@
   "days": [
     {
       "name": "SUNDAY",
-      "date": 13,
+      "date": 20,
       "highlight": false,
       "sessions": [
         {
-          "id": "sunday-13-0",
+          "id": "sunday-20-0",
           "startTime": "7:00 AM",
           "endTime": "8:30 AM",
           "title": "Pickleball Open Play: All Levels Drill Session: Bring Your Own Partner",
@@ -15,28 +15,28 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-1",
+          "id": "sunday-20-1",
           "startTime": "8:30 AM",
           "endTime": "10:00 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-2",
+          "id": "sunday-20-2",
           "startTime": "8:30 AM",
           "endTime": "10:00 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-3",
+          "id": "sunday-20-3",
           "startTime": "8:30 AM",
           "endTime": "10:00 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-4",
+          "id": "sunday-20-4",
           "startTime": "8:30 AM",
           "endTime": "10:00 AM",
           "title": "Pickleball Open Play: All Levels DUPR Optional",
@@ -44,77 +44,77 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-5",
+          "id": "sunday-20-5",
           "startTime": "10:00 AM",
           "endTime": "12:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-6",
+          "id": "sunday-20-6",
           "startTime": "10:00 AM",
           "endTime": "12:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-7",
+          "id": "sunday-20-7",
           "startTime": "10:00 AM",
           "endTime": "12:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-8",
+          "id": "sunday-20-8",
           "startTime": "10:00 AM",
           "endTime": "12:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-9",
+          "id": "sunday-20-9",
           "startTime": "10:00 AM",
           "endTime": "12:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-10",
+          "id": "sunday-20-10",
           "startTime": "12:00 PM",
           "endTime": "2:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-11",
+          "id": "sunday-20-11",
           "startTime": "12:00 PM",
           "endTime": "2:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-12",
+          "id": "sunday-20-12",
           "startTime": "12:00 PM",
           "endTime": "2:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-13",
+          "id": "sunday-20-13",
           "startTime": "12:00 PM",
           "endTime": "2:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-14",
+          "id": "sunday-20-14",
           "startTime": "12:00 PM",
           "endTime": "2:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-15",
+          "id": "sunday-20-15",
           "startTime": "2:00 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play : Singles (1v1) 4.0+ DUPR Mandatory: Club Submit",
@@ -122,15 +122,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-16",
-          "startTime": "2:00 PM",
-          "endTime": "3:30 PM",
-          "title": "Pickleball Open Play : Singles (1v1) All Levels DUPR Optional",
-          "subtitle": "Skill Level: All Levels",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "sunday-13-17",
+          "id": "sunday-20-16",
           "startTime": "2:00 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play: Singles (1v1) 3.5-4.0 DUPR Mandatory: Club Submit",
@@ -138,7 +130,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-18",
+          "id": "sunday-20-17",
           "startTime": "2:00 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play: Singles (1v1) 4.5+ (80% Reliability Required) DUPR Optional",
@@ -146,7 +138,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-19",
+          "id": "sunday-20-18",
           "startTime": "2:00 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play: Singles (1v1) NR-3.5 DUPR Mandatory: Club Submit",
@@ -154,84 +146,84 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-20",
+          "id": "sunday-20-19",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-21",
+          "id": "sunday-20-20",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-22",
+          "id": "sunday-20-21",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-23",
+          "id": "sunday-20-22",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-24",
+          "id": "sunday-20-23",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-25",
+          "id": "sunday-20-24",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-26",
+          "id": "sunday-20-25",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-27",
+          "id": "sunday-20-26",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-28",
+          "id": "sunday-20-27",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-29",
+          "id": "sunday-20-28",
           "startTime": "7:30 PM",
           "endTime": "9:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-30",
+          "id": "sunday-20-29",
           "startTime": "7:30 PM",
           "endTime": "9:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-31",
+          "id": "sunday-20-30",
           "startTime": "7:30 PM",
           "endTime": "9:30 PM",
           "title": "Pickleball Open Play: All Levels DUPR Optional",
@@ -239,36 +231,36 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-32",
+          "id": "sunday-20-31",
           "startTime": "9:00 PM",
           "endTime": "10:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-33",
+          "id": "sunday-20-32",
           "startTime": "9:00 PM",
           "endTime": "10:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "sunday-13-34",
+          "id": "sunday-20-33",
           "startTime": "9:00 PM",
           "endTime": "10:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         }
       ],
-      "header": "SUNDAY 13"
+      "header": "SUNDAY 20"
     },
     {
       "name": "MONDAY",
-      "date": 14,
+      "date": 21,
       "highlight": false,
       "sessions": [
         {
-          "id": "monday-14-35",
+          "id": "monday-21-34",
           "startTime": "6:30 AM",
           "endTime": "8:00 AM",
           "title": "Pickleball Open Play: All Levels Drill Session: Bring Your Own Partner",
@@ -276,7 +268,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-36",
+          "id": "monday-21-35",
           "startTime": "6:30 AM",
           "endTime": "8:00 AM",
           "title": "Pickleball Open Play: All Levels DUPR Optional",
@@ -284,7 +276,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-37",
+          "id": "monday-21-36",
           "startTime": "8:00 AM",
           "endTime": "9:30 AM",
           "title": "Pickleball Open Play: All Levels Drill Session: Bring Your Own Partner",
@@ -292,7 +284,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-38",
+          "id": "monday-21-37",
           "startTime": "8:00 AM",
           "endTime": "9:30 AM",
           "title": "Pickleball Open Play: All Levels DUPR Optional",
@@ -300,21 +292,21 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-39",
+          "id": "monday-21-38",
           "startTime": "9:30 AM",
           "endTime": "11:30 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-40",
+          "id": "monday-21-39",
           "startTime": "9:30 AM",
           "endTime": "11:30 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-41",
+          "id": "monday-21-40",
           "startTime": "9:30 AM",
           "endTime": "11:30 AM",
           "title": "Pickleball Open Play : All Levels DUPR Optional",
@@ -322,7 +314,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-42",
+          "id": "monday-21-41",
           "startTime": "9:30 AM",
           "endTime": "11:30 AM",
           "title": "Pickleball Open Play: Womens NR/2.0+ DUPR Optional",
@@ -330,7 +322,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-43",
+          "id": "monday-21-42",
           "startTime": "11:30 AM",
           "endTime": "1:00 PM",
           "title": "Pickleball Open Play: All Levels Drill Session: Bring Your Own Partner",
@@ -338,28 +330,28 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-44",
+          "id": "monday-21-43",
           "startTime": "11:30 AM",
           "endTime": "1:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-45",
+          "id": "monday-21-44",
           "startTime": "11:30 AM",
           "endTime": "1:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-46",
+          "id": "monday-21-45",
           "startTime": "11:30 AM",
           "endTime": "1:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-47",
+          "id": "monday-21-46",
           "startTime": "12:00 PM",
           "endTime": "2:00 PM",
           "title": "Pickleball Open Play: All Levels DUPR Optional",
@@ -367,28 +359,28 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-48",
+          "id": "monday-21-47",
           "startTime": "1:30 PM",
           "endTime": "3:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-49",
+          "id": "monday-21-48",
           "startTime": "1:30 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-50",
+          "id": "monday-21-49",
           "startTime": "1:30 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-51",
+          "id": "monday-21-50",
           "startTime": "1:30 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play: All Levels DUPR Optional",
@@ -396,7 +388,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-52",
+          "id": "monday-21-51",
           "startTime": "2:00 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play: All Levels Drill Session: Bring your own partner",
@@ -404,28 +396,28 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-53",
+          "id": "monday-21-52",
           "startTime": "3:00 PM",
           "endTime": "5:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-54",
+          "id": "monday-21-53",
           "startTime": "3:30 PM",
           "endTime": "5:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-55",
+          "id": "monday-21-54",
           "startTime": "3:30 PM",
           "endTime": "5:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-56",
+          "id": "monday-21-55",
           "startTime": "3:30 PM",
           "endTime": "5:00 PM",
           "title": "Pickleball Open Play : All Levels DUPR Optional",
@@ -433,21 +425,21 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-57",
+          "id": "monday-21-56",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-58",
+          "id": "monday-21-57",
           "startTime": "5:00 PM",
           "endTime": "6:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-59",
+          "id": "monday-21-58",
           "startTime": "5:00 PM",
           "endTime": "6:30 PM",
           "title": "Pickleball Open Play : All Levels DUPR Optional",
@@ -455,28 +447,28 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-60",
+          "id": "monday-21-59",
           "startTime": "5:00 PM",
           "endTime": "7:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-61",
+          "id": "monday-21-60",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-62",
+          "id": "monday-21-61",
           "startTime": "6:30 PM",
           "endTime": "8:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-63",
+          "id": "monday-21-62",
           "startTime": "6:30 PM",
           "endTime": "8:30 PM",
           "title": "Pickleball Open Play : All Levels DUPR Optional",
@@ -484,49 +476,49 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-64",
+          "id": "monday-21-63",
           "startTime": "7:00 PM",
           "endTime": "8:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-65",
+          "id": "monday-21-64",
           "startTime": "7:30 PM",
           "endTime": "9:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-66",
+          "id": "monday-21-65",
           "startTime": "8:00 PM",
           "endTime": "9:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-67",
+          "id": "monday-21-66",
           "startTime": "8:30 PM",
           "endTime": "10:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-68",
+          "id": "monday-21-67",
           "startTime": "8:30 PM",
           "endTime": "10:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-69",
+          "id": "monday-21-68",
           "startTime": "8:30 PM",
           "endTime": "10:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-70",
+          "id": "monday-21-69",
           "startTime": "9:30 PM",
           "endTime": "11:30 PM",
           "title": "Pickleball Open Play : All Levels DUPR Optional (4on/4off)",
@@ -534,22 +526,22 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "monday-14-71",
+          "id": "monday-21-70",
           "startTime": "10:00 PM",
           "endTime": "11:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         }
       ],
-      "header": "MONDAY 14"
+      "header": "MONDAY 21"
     },
     {
       "name": "TUESDAY",
-      "date": 15,
+      "date": 22,
       "highlight": false,
       "sessions": [
         {
-          "id": "tuesday-15-72",
+          "id": "tuesday-22-71",
           "startTime": "6:30 AM",
           "endTime": "8:00 AM",
           "title": "Pickleball Open Play: All Levels Drill Session: Bring Your Own Partner",
@@ -557,7 +549,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-73",
+          "id": "tuesday-22-72",
           "startTime": "6:30 AM",
           "endTime": "8:00 AM",
           "title": "Pickleball Open Play: All Levels DUPR Optional",
@@ -565,7 +557,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-74",
+          "id": "tuesday-22-73",
           "startTime": "8:00 AM",
           "endTime": "9:30 AM",
           "title": "Pickleball Open Play: All Levels Drill Session: Bring Your Own Partner",
@@ -573,7 +565,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-75",
+          "id": "tuesday-22-74",
           "startTime": "9:30 AM",
           "endTime": "11:00 AM",
           "title": "Pickleball Open Play : Womens All Levels DUPR Optional",
@@ -581,28 +573,28 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-76",
+          "id": "tuesday-22-75",
           "startTime": "9:30 AM",
           "endTime": "11:30 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-77",
+          "id": "tuesday-22-76",
           "startTime": "9:30 AM",
           "endTime": "11:30 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-78",
+          "id": "tuesday-22-77",
           "startTime": "9:30 AM",
           "endTime": "11:30 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-79",
+          "id": "tuesday-22-78",
           "startTime": "9:30 AM",
           "endTime": "11:30 AM",
           "title": "Pickleball Open Play: All Levels DUPR Optional",
@@ -610,7 +602,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-80",
+          "id": "tuesday-22-79",
           "startTime": "11:30 AM",
           "endTime": "1:00 PM",
           "title": "Pickleball Open Play: All Levels DUPR Optional",
@@ -618,49 +610,49 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-81",
+          "id": "tuesday-22-80",
           "startTime": "11:30 AM",
           "endTime": "1:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-82",
+          "id": "tuesday-22-81",
           "startTime": "12:00 PM",
           "endTime": "1:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-83",
+          "id": "tuesday-22-82",
           "startTime": "12:00 PM",
           "endTime": "1:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-84",
+          "id": "tuesday-22-83",
           "startTime": "12:00 PM",
           "endTime": "1:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-85",
+          "id": "tuesday-22-84",
           "startTime": "1:00 PM",
           "endTime": "2:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-86",
+          "id": "tuesday-22-85",
           "startTime": "1:30 PM",
           "endTime": "3:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-87",
+          "id": "tuesday-22-86",
           "startTime": "1:30 PM",
           "endTime": "3:00 PM",
           "title": "Pickleball Open Play : All Levels DUPR Optional",
@@ -668,56 +660,56 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-88",
+          "id": "tuesday-22-87",
           "startTime": "1:30 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-89",
+          "id": "tuesday-22-88",
           "startTime": "1:30 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-90",
+          "id": "tuesday-22-89",
           "startTime": "2:30 PM",
           "endTime": "4:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-91",
+          "id": "tuesday-22-90",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-92",
+          "id": "tuesday-22-91",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-93",
+          "id": "tuesday-22-92",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-94",
+          "id": "tuesday-22-93",
           "startTime": "4:00 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-95",
+          "id": "tuesday-22-94",
           "startTime": "4:00 PM",
           "endTime": "6:00 PM",
           "title": "Pickleball Open Play : All Levels DUPR Optional",
@@ -725,91 +717,91 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-96",
+          "id": "tuesday-22-95",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-97",
+          "id": "tuesday-22-96",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-98",
+          "id": "tuesday-22-97",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-99",
+          "id": "tuesday-22-98",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-100",
+          "id": "tuesday-22-99",
           "startTime": "7:30 PM",
           "endTime": "9:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-101",
+          "id": "tuesday-22-100",
           "startTime": "7:30 PM",
           "endTime": "9:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-102",
+          "id": "tuesday-22-101",
           "startTime": "7:30 PM",
           "endTime": "9:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-103",
+          "id": "tuesday-22-102",
           "startTime": "7:30 PM",
           "endTime": "9:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-104",
+          "id": "tuesday-22-103",
           "startTime": "8:00 PM",
           "endTime": "9:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-105",
+          "id": "tuesday-22-104",
           "startTime": "9:30 PM",
           "endTime": "11:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-106",
+          "id": "tuesday-22-105",
           "startTime": "9:30 PM",
           "endTime": "11:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-107",
+          "id": "tuesday-22-106",
           "startTime": "9:30 PM",
           "endTime": "11:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "tuesday-15-108",
+          "id": "tuesday-22-107",
           "startTime": "9:30 PM",
           "endTime": "11:30 PM",
           "title": "Pickleball Open Play : All Levels DUPR Optional",
@@ -817,15 +809,15 @@
           "location": "Indoor Pickleball Courts"
         }
       ],
-      "header": "TUESDAY 15"
+      "header": "TUESDAY 22"
     },
     {
       "name": "WEDNESDAY",
-      "date": 16,
+      "date": 23,
       "highlight": false,
       "sessions": [
         {
-          "id": "wednesday-16-109",
+          "id": "wednesday-23-108",
           "startTime": "6:30 AM",
           "endTime": "8:00 AM",
           "title": "Pickleball Open Play : All Levels DUPR Optional",
@@ -833,7 +825,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-110",
+          "id": "wednesday-23-109",
           "startTime": "6:30 AM",
           "endTime": "8:00 AM",
           "title": "Pickleball Open Play: All Levels Drill Session: Bring Your Own Partner",
@@ -841,21 +833,21 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-111",
+          "id": "wednesday-23-110",
           "startTime": "7:00 AM",
           "endTime": "8:30 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-112",
+          "id": "wednesday-23-111",
           "startTime": "7:00 AM",
           "endTime": "9:00 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-113",
+          "id": "wednesday-23-112",
           "startTime": "8:00 AM",
           "endTime": "9:30 AM",
           "title": "Pickleball Open Play : All Levels Drill Session: Bring Your Own Partner",
@@ -863,22 +855,14 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-114",
-          "startTime": "8:00 AM",
-          "endTime": "9:30 AM",
-          "title": "Pickleball Open Play: All Levels DUPR Optional",
-          "subtitle": "Skill Level: All Levels",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "wednesday-16-115",
+          "id": "wednesday-23-113",
           "startTime": "9:00 AM",
           "endTime": "10:30 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-116",
+          "id": "wednesday-23-114",
           "startTime": "9:30 AM",
           "endTime": "11:30 AM",
           "title": "Pickleball Open Play : All Levels BYO3",
@@ -886,50 +870,50 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-117",
+          "id": "wednesday-23-115",
           "startTime": "9:30 AM",
           "endTime": "11:30 AM",
           "title": "Pickleball Open Play : Women's",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-118",
+          "id": "wednesday-23-116",
           "startTime": "10:00 AM",
           "endTime": "12:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-119",
+          "id": "wednesday-23-117",
           "startTime": "11:30 AM",
-          "endTime": "1:30 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "wednesday-16-120",
-          "startTime": "11:30 AM",
-          "endTime": "1:30 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "wednesday-16-121",
-          "startTime": "11:30 AM",
-          "endTime": "1:30 PM",
+          "endTime": "1:00 PM",
           "title": "Pickleball Open Play: All Levels DUPR Optional",
           "subtitle": "Skill Level: All Levels",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-122",
+          "id": "wednesday-23-118",
+          "startTime": "11:30 AM",
+          "endTime": "1:30 PM",
+          "title": "Pickleball Open Play",
+          "location": "Indoor Pickleball Courts"
+        },
+        {
+          "id": "wednesday-23-119",
+          "startTime": "11:30 AM",
+          "endTime": "1:30 PM",
+          "title": "Pickleball Open Play",
+          "location": "Indoor Pickleball Courts"
+        },
+        {
+          "id": "wednesday-23-120",
           "startTime": "12:00 PM",
           "endTime": "1:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-123",
+          "id": "wednesday-23-121",
           "startTime": "12:30 PM",
           "endTime": "2:00 PM",
           "title": "Pickleball Open Play : All Levels DUPR Optional",
@@ -937,28 +921,28 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-124",
+          "id": "wednesday-23-122",
           "startTime": "1:30 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-125",
+          "id": "wednesday-23-123",
           "startTime": "1:30 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-126",
+          "id": "wednesday-23-124",
           "startTime": "1:30 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-127",
+          "id": "wednesday-23-125",
           "startTime": "2:00 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play : Singles (1v1): 3.5-4.25 DUPR Optional",
@@ -966,14 +950,14 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-128",
+          "id": "wednesday-23-126",
           "startTime": "2:00 PM",
           "endTime": "4:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-129",
+          "id": "wednesday-23-127",
           "startTime": "3:30 PM",
           "endTime": "5:00 PM",
           "title": "Pickleball Open Play : All Levels DUPR Optional",
@@ -981,98 +965,98 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-130",
+          "id": "wednesday-23-128",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-131",
+          "id": "wednesday-23-129",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-132",
+          "id": "wednesday-23-130",
           "startTime": "4:00 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-133",
+          "id": "wednesday-23-131",
           "startTime": "5:00 PM",
           "endTime": "6:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-134",
+          "id": "wednesday-23-132",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-135",
+          "id": "wednesday-23-133",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-136",
+          "id": "wednesday-23-134",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-137",
+          "id": "wednesday-23-135",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-138",
+          "id": "wednesday-23-136",
           "startTime": "6:00 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play : Women's",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-139",
+          "id": "wednesday-23-137",
           "startTime": "6:30 PM",
           "endTime": "8:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-140",
+          "id": "wednesday-23-138",
           "startTime": "7:30 PM",
           "endTime": "9:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-141",
+          "id": "wednesday-23-139",
           "startTime": "7:30 PM",
           "endTime": "9:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-142",
+          "id": "wednesday-23-140",
           "startTime": "7:30 PM",
           "endTime": "9:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-143",
+          "id": "wednesday-23-141",
           "startTime": "7:30 PM",
           "endTime": "9:30 PM",
           "title": "Pickleball Open Play : All Levels DUPR Optional",
@@ -1080,7 +1064,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-144",
+          "id": "wednesday-23-142",
           "startTime": "8:30 PM",
           "endTime": "10:30 PM",
           "title": "Pickleball Open Play : All Levels DUPR Optional",
@@ -1088,28 +1072,28 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-145",
+          "id": "wednesday-23-143",
           "startTime": "9:30 PM",
           "endTime": "11:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-146",
+          "id": "wednesday-23-144",
           "startTime": "9:30 PM",
           "endTime": "11:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-147",
+          "id": "wednesday-23-145",
           "startTime": "9:30 PM",
           "endTime": "11:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "wednesday-16-148",
+          "id": "wednesday-23-146",
           "startTime": "9:30 PM",
           "endTime": "11:30 PM",
           "title": "Pickleball Open Play : All Levels DUPR Optional",
@@ -1117,23 +1101,15 @@
           "location": "Indoor Pickleball Courts"
         }
       ],
-      "header": "WEDNESDAY 16"
+      "header": "WEDNESDAY 23"
     },
     {
       "name": "THURSDAY",
-      "date": 17,
+      "date": 24,
       "highlight": false,
       "sessions": [
         {
-          "id": "thursday-17-149",
-          "startTime": "6:30 AM",
-          "endTime": "8:00 AM",
-          "title": "Pickleball Open Play : All Levels DUPR Optional",
-          "subtitle": "Skill Level: All Levels",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-150",
+          "id": "thursday-24-147",
           "startTime": "6:30 AM",
           "endTime": "8:00 AM",
           "title": "Pickleball Open Play: All Levels Drill Session: Bring Your Own Partner",
@@ -1141,7 +1117,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "thursday-17-151",
+          "id": "thursday-24-148",
           "startTime": "8:00 AM",
           "endTime": "9:30 AM",
           "title": "Pickleball Open Play: All Levels Drill Session: Bring Your Own Partner",
@@ -1149,513 +1125,382 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "thursday-17-152",
+          "id": "thursday-24-149",
           "startTime": "9:30 AM",
           "endTime": "11:00 AM",
-          "title": "Pickleball Open Play",
+          "title": "Pickleball Open Play : All Levels BYO3",
+          "subtitle": "Skill Level: All Levels",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "thursday-17-153",
+          "id": "thursday-24-150",
           "startTime": "9:30 AM",
           "endTime": "11:00 AM",
           "title": "Pickleball Open Play : Women's",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "thursday-17-154",
+          "id": "thursday-24-151",
           "startTime": "9:30 AM",
           "endTime": "11:30 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "thursday-17-155",
+          "id": "thursday-24-152",
           "startTime": "11:00 AM",
           "endTime": "1:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "thursday-17-156",
+          "id": "thursday-24-153",
           "startTime": "11:30 AM",
           "endTime": "1:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "thursday-17-157",
+          "id": "thursday-24-154",
           "startTime": "11:30 AM",
           "endTime": "1:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "thursday-17-158",
+          "id": "thursday-24-155",
           "startTime": "11:30 AM",
           "endTime": "1:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "thursday-17-159",
+          "id": "thursday-24-156",
           "startTime": "12:00 PM",
           "endTime": "2:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "thursday-17-160",
+          "id": "thursday-24-157",
           "startTime": "1:00 PM",
           "endTime": "2:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "thursday-17-161",
+          "id": "thursday-24-158",
           "startTime": "1:00 PM",
           "endTime": "2:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "thursday-17-162",
+          "id": "thursday-24-159",
           "startTime": "1:00 PM",
           "endTime": "2:30 PM",
-          "title": "Pickleball Open Play: All Levels DUPR Optional",
-          "subtitle": "Skill Level: All Levels",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-163",
-          "startTime": "1:30 PM",
-          "endTime": "3:30 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-164",
-          "startTime": "2:00 PM",
-          "endTime": "3:30 PM",
           "title": "Pickleball Open Play : Singles (1v1): 3.5-4.25 DUPR Optional",
           "subtitle": "Skill Level: 3.5-",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "thursday-17-165",
-          "startTime": "2:30 PM",
-          "endTime": "4:00 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-166",
-          "startTime": "2:30 PM",
-          "endTime": "4:00 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-167",
-          "startTime": "2:30 PM",
-          "endTime": "4:00 PM",
-          "title": "Pickleball Open Play : All Levels DUPR Optional",
-          "subtitle": "Skill Level: All Levels",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-168",
-          "startTime": "3:30 PM",
-          "endTime": "5:00 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-169",
-          "startTime": "4:00 PM",
-          "endTime": "5:30 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-170",
-          "startTime": "4:00 PM",
-          "endTime": "5:30 PM",
-          "title": "Pickleball Open Play : All Levels (4on/4off) DUPR Optional",
-          "subtitle": "Skill Level: All Levels",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-171",
-          "startTime": "4:00 PM",
-          "endTime": "6:00 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-172",
-          "startTime": "4:00 PM",
-          "endTime": "6:00 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-173",
-          "startTime": "5:30 PM",
-          "endTime": "7:30 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-174",
-          "startTime": "6:00 PM",
-          "endTime": "8:00 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-175",
-          "startTime": "6:00 PM",
-          "endTime": "8:00 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-176",
-          "startTime": "6:00 PM",
-          "endTime": "8:00 PM",
-          "title": "Pickleball Open Play : All Levels DUPR Optional",
-          "subtitle": "Skill Level: All Levels",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-177",
-          "startTime": "7:30 PM",
-          "endTime": "9:30 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-178",
-          "startTime": "7:30 PM",
-          "endTime": "9:30 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-179",
-          "startTime": "8:00 PM",
-          "endTime": "9:30 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-180",
-          "startTime": "8:00 PM",
-          "endTime": "9:30 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-181",
-          "startTime": "9:30 PM",
-          "endTime": "11:30 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-182",
-          "startTime": "9:30 PM",
-          "endTime": "11:30 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-183",
-          "startTime": "9:30 PM",
-          "endTime": "11:30 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "thursday-17-184",
-          "startTime": "9:30 PM",
-          "endTime": "11:30 PM",
-          "title": "Pickleball Open Play: All Levels-DUPR Optional",
+          "id": "thursday-24-160",
+          "startTime": "1:00 PM",
+          "endTime": "2:30 PM",
+          "title": "Pickleball Open Play: All Levels DUPR Optional",
           "subtitle": "Skill Level: All Levels",
           "location": "Indoor Pickleball Courts"
         }
       ],
-      "header": "THURSDAY 17"
+      "header": "THURSDAY 24"
     },
     {
       "name": "FRIDAY",
-      "date": 18,
+      "date": 25,
       "highlight": false,
       "sessions": [
         {
-          "id": "friday-18-185",
-          "startTime": "6:30 AM",
-          "endTime": "8:00 AM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "friday-18-186",
-          "startTime": "6:30 AM",
-          "endTime": "8:00 AM",
+          "id": "friday-25-0",
+          "startTime": "7:00 AM",
+          "endTime": "8:30 AM",
           "title": "Pickleball Open Play: All Levels Drill Session: Bring Your Own Partner",
-          "subtitle": "Skill Level: All Levels",
+          "subtitle": "Skill Level: All Levels (Based on SUNDAY)",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "friday-18-187",
-          "startTime": "6:30 AM",
-          "endTime": "8:00 AM",
-          "title": "Pickleball Open Play: All Levels DUPR Optional",
-          "subtitle": "Skill Level: All Levels",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "friday-18-188",
-          "startTime": "8:00 AM",
-          "endTime": "9:30 AM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "friday-18-189",
-          "startTime": "8:00 AM",
-          "endTime": "9:30 AM",
-          "title": "Pickleball Open Play : All Levels Drill Session: Bring Your Own Partner",
-          "subtitle": "Skill Level: All Levels",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "friday-18-190",
-          "startTime": "8:00 AM",
+          "id": "friday-25-1",
+          "startTime": "8:30 AM",
           "endTime": "10:00 AM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-191",
-          "startTime": "8:00 AM",
+          "id": "friday-25-2",
+          "startTime": "8:30 AM",
+          "endTime": "10:00 AM",
+          "title": "Pickleball Open Play",
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
+        },
+        {
+          "id": "friday-25-3",
+          "startTime": "8:30 AM",
+          "endTime": "10:00 AM",
+          "title": "Pickleball Open Play",
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
+        },
+        {
+          "id": "friday-25-4",
+          "startTime": "8:30 AM",
           "endTime": "10:00 AM",
           "title": "Pickleball Open Play: All Levels DUPR Optional",
-          "subtitle": "Skill Level: All Levels",
+          "subtitle": "Skill Level: All Levels (Based on SUNDAY)",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "friday-18-192",
-          "startTime": "9:30 AM",
-          "endTime": "11:30 AM",
-          "title": "Pickleball Open Play : Womens All Levels DUPR Optional",
-          "subtitle": "Skill Level: All Levels",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "friday-18-193",
-          "startTime": "10:00 AM",
-          "endTime": "11:30 AM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "friday-18-194",
+          "id": "friday-25-5",
           "startTime": "10:00 AM",
           "endTime": "12:00 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-195",
-          "startTime": "11:30 AM",
-          "endTime": "1:00 PM",
+          "id": "friday-25-6",
+          "startTime": "10:00 AM",
+          "endTime": "12:00 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-196",
-          "startTime": "11:30 AM",
-          "endTime": "1:30 PM",
+          "id": "friday-25-7",
+          "startTime": "10:00 AM",
+          "endTime": "12:00 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-197",
-          "startTime": "11:30 AM",
-          "endTime": "1:30 PM",
+          "id": "friday-25-8",
+          "startTime": "10:00 AM",
+          "endTime": "12:00 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-198",
+          "id": "friday-25-9",
+          "startTime": "10:00 AM",
+          "endTime": "12:00 PM",
+          "title": "Pickleball Open Play",
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
+        },
+        {
+          "id": "friday-25-10",
           "startTime": "12:00 PM",
-          "endTime": "1:30 PM",
-          "title": "Pickleball Open Play: All Levels Drill Session: Bring your own partner",
-          "subtitle": "Skill Level: All Levels",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "friday-18-199",
-          "startTime": "1:00 PM",
-          "endTime": "2:30 PM",
-          "title": "Pickleball Open Play : All Levels DUPR Optional",
-          "subtitle": "Skill Level: All Levels",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "friday-18-200",
-          "startTime": "1:30 PM",
-          "endTime": "3:30 PM",
+          "endTime": "2:00 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-201",
-          "startTime": "1:30 PM",
-          "endTime": "3:30 PM",
+          "id": "friday-25-11",
+          "startTime": "12:00 PM",
+          "endTime": "2:00 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-202",
-          "startTime": "1:30 PM",
-          "endTime": "3:30 PM",
+          "id": "friday-25-12",
+          "startTime": "12:00 PM",
+          "endTime": "2:00 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-203",
+          "id": "friday-25-13",
+          "startTime": "12:00 PM",
+          "endTime": "2:00 PM",
+          "title": "Pickleball Open Play",
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
+        },
+        {
+          "id": "friday-25-14",
+          "startTime": "12:00 PM",
+          "endTime": "2:00 PM",
+          "title": "Pickleball Open Play",
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
+        },
+        {
+          "id": "friday-25-15",
           "startTime": "2:00 PM",
           "endTime": "3:30 PM",
-          "title": "Pickleball Open Play : Singles (1v1): All Levels DUPR Optional",
-          "subtitle": "Skill Level: All Levels",
+          "title": "Pickleball Open Play : Singles (1v1) 4.0+ DUPR Mandatory: Club Submit",
+          "subtitle": "Skill Level: 4.0+ (Based on SUNDAY)",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "friday-18-204",
+          "id": "friday-25-16",
+          "startTime": "2:00 PM",
+          "endTime": "3:30 PM",
+          "title": "Pickleball Open Play: Singles (1v1) 3.5-4.0 DUPR Mandatory: Club Submit",
+          "subtitle": "Skill Level: 3.5- (Based on SUNDAY)",
+          "location": "Indoor Pickleball Courts"
+        },
+        {
+          "id": "friday-25-17",
+          "startTime": "2:00 PM",
+          "endTime": "3:30 PM",
+          "title": "Pickleball Open Play: Singles (1v1) 4.5+ (80% Reliability Required) DUPR Optional",
+          "subtitle": "Skill Level: 4.5+ (Based on SUNDAY)",
+          "location": "Indoor Pickleball Courts"
+        },
+        {
+          "id": "friday-25-18",
+          "startTime": "2:00 PM",
+          "endTime": "3:30 PM",
+          "title": "Pickleball Open Play: Singles (1v1) NR-3.5 DUPR Mandatory: Club Submit",
+          "subtitle": "Skill Level: 3.5 (Based on SUNDAY)",
+          "location": "Indoor Pickleball Courts"
+        },
+        {
+          "id": "friday-25-19",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-205",
+          "id": "friday-25-20",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-206",
+          "id": "friday-25-21",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-207",
+          "id": "friday-25-22",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-208",
+          "id": "friday-25-23",
+          "startTime": "3:30 PM",
+          "endTime": "5:30 PM",
+          "title": "Pickleball Open Play",
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
+        },
+        {
+          "id": "friday-25-24",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-209",
+          "id": "friday-25-25",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-210",
+          "id": "friday-25-26",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-211",
+          "id": "friday-25-27",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-212",
+          "id": "friday-25-28",
+          "startTime": "7:30 PM",
+          "endTime": "9:00 PM",
+          "title": "Pickleball Open Play",
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
+        },
+        {
+          "id": "friday-25-29",
+          "startTime": "7:30 PM",
+          "endTime": "9:00 PM",
+          "title": "Pickleball Open Play",
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
+        },
+        {
+          "id": "friday-25-30",
           "startTime": "7:30 PM",
           "endTime": "9:30 PM",
-          "title": "Pickleball Open Play",
+          "title": "Pickleball Open Play: All Levels DUPR Optional",
+          "subtitle": "Skill Level: All Levels (Based on SUNDAY)",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "friday-18-213",
-          "startTime": "7:30 PM",
-          "endTime": "9:30 PM",
+          "id": "friday-25-31",
+          "startTime": "9:00 PM",
+          "endTime": "10:30 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-214",
-          "startTime": "7:30 PM",
-          "endTime": "9:30 PM",
+          "id": "friday-25-32",
+          "startTime": "9:00 PM",
+          "endTime": "10:30 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         },
         {
-          "id": "friday-18-215",
-          "startTime": "7:30 PM",
-          "endTime": "9:30 PM",
+          "id": "friday-25-33",
+          "startTime": "9:00 PM",
+          "endTime": "10:30 PM",
           "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "friday-18-216",
-          "startTime": "9:30 PM",
-          "endTime": "11:30 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "friday-18-217",
-          "startTime": "9:30 PM",
-          "endTime": "11:30 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "friday-18-218",
-          "startTime": "9:30 PM",
-          "endTime": "11:30 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
-        },
-        {
-          "id": "friday-18-219",
-          "startTime": "9:30 PM",
-          "endTime": "11:30 PM",
-          "title": "Pickleball Open Play",
-          "location": "Indoor Pickleball Courts"
+          "location": "Indoor Pickleball Courts",
+          "subtitle": "Based on SUNDAY"
         }
       ],
-      "header": "FRIDAY 18"
+      "header": "FRIDAY 25"
     },
     {
       "name": "SATURDAY",
-      "date": 19,
+      "date": 26,
       "highlight": false,
       "sessions": [
         {
-          "id": "saturday-19-220",
+          "id": "saturday-26-161",
           "startTime": "7:00 AM",
           "endTime": "8:30 AM",
           "title": "Pickleball Open Play : All Levels Drill Session: Bring Your Own Partner",
@@ -1663,28 +1508,28 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-221",
+          "id": "saturday-26-162",
           "startTime": "8:30 AM",
           "endTime": "10:00 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-222",
+          "id": "saturday-26-163",
           "startTime": "8:30 AM",
           "endTime": "10:00 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-223",
+          "id": "saturday-26-164",
           "startTime": "8:30 AM",
           "endTime": "10:00 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-224",
+          "id": "saturday-26-165",
           "startTime": "8:30 AM",
           "endTime": "10:00 AM",
           "title": "Pickleball Open Play: All Levels DUPR Optional",
@@ -1692,35 +1537,35 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-225",
+          "id": "saturday-26-166",
           "startTime": "10:00 AM",
           "endTime": "11:30 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-226",
+          "id": "saturday-26-167",
           "startTime": "10:00 AM",
           "endTime": "11:30 AM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-227",
+          "id": "saturday-26-168",
           "startTime": "10:00 AM",
           "endTime": "12:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-228",
+          "id": "saturday-26-169",
           "startTime": "10:00 AM",
           "endTime": "12:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-229",
+          "id": "saturday-26-170",
           "startTime": "10:00 AM",
           "endTime": "12:00 PM",
           "title": "Pickleball Open Play: Womens All Levels DUPR Optional",
@@ -1728,28 +1573,28 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-230",
+          "id": "saturday-26-171",
           "startTime": "11:30 AM",
           "endTime": "1:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-231",
+          "id": "saturday-26-172",
           "startTime": "11:30 AM",
           "endTime": "1:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-232",
+          "id": "saturday-26-173",
           "startTime": "12:00 PM",
           "endTime": "2:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-233",
+          "id": "saturday-26-174",
           "startTime": "12:00 PM",
           "endTime": "2:00 PM",
           "title": "Pickleball Open Play : All Levels DUPR Optional",
@@ -1757,7 +1602,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-234",
+          "id": "saturday-26-175",
           "startTime": "2:00 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play: Singles (1v1) 4.5+DUPR Optional",
@@ -1765,7 +1610,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-235",
+          "id": "saturday-26-176",
           "startTime": "2:00 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play: Singles(1v1) 3.5-4.0 DUPR Mandatory: Club Submit",
@@ -1773,7 +1618,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-236",
+          "id": "saturday-26-177",
           "startTime": "2:00 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play: Singles(1v1) 4.0+ DUPR Mandatory: Club Submit",
@@ -1781,7 +1626,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-237",
+          "id": "saturday-26-178",
           "startTime": "2:00 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play: Singles(1v1) All Levels DUPR Optional",
@@ -1789,7 +1634,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-238",
+          "id": "saturday-26-179",
           "startTime": "2:00 PM",
           "endTime": "3:30 PM",
           "title": "Pickleball Open Play: Singles(1v1) NR-3.5 DUPR Mandatory: Club Submit",
@@ -1797,21 +1642,21 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-239",
+          "id": "saturday-26-180",
           "startTime": "3:30 PM",
           "endTime": "5:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-240",
+          "id": "saturday-26-181",
           "startTime": "3:30 PM",
           "endTime": "5:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-241",
+          "id": "saturday-26-182",
           "startTime": "3:30 PM",
           "endTime": "5:00 PM",
           "title": "Pickleball Open Play : All Levels DUPR Optional",
@@ -1819,28 +1664,28 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-242",
+          "id": "saturday-26-183",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-243",
+          "id": "saturday-26-184",
           "startTime": "3:30 PM",
           "endTime": "5:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-244",
+          "id": "saturday-26-185",
           "startTime": "5:00 PM",
           "endTime": "7:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-245",
+          "id": "saturday-26-186",
           "startTime": "5:00 PM",
           "endTime": "7:00 PM",
           "title": "Pickleball Open Play: All Levels (4on/4off) DUPR Optional",
@@ -1848,28 +1693,28 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-246",
+          "id": "saturday-26-187",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-247",
+          "id": "saturday-26-188",
           "startTime": "5:30 PM",
           "endTime": "7:30 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-248",
+          "id": "saturday-26-189",
           "startTime": "7:00 PM",
           "endTime": "9:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-249",
+          "id": "saturday-26-190",
           "startTime": "7:30 PM",
           "endTime": "8:30 PM",
           "title": "Pickleball Open Play : All Levels Drill Session (Bring your own Partner)",
@@ -1877,21 +1722,21 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-250",
+          "id": "saturday-26-191",
           "startTime": "7:30 PM",
           "endTime": "9:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-251",
+          "id": "saturday-26-192",
           "startTime": "8:00 PM",
           "endTime": "10:00 PM",
           "title": "Pickleball Open Play",
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-252",
+          "id": "saturday-26-193",
           "startTime": "8:30 PM",
           "endTime": "10:30 PM",
           "title": "Pickleball Open Play: All Levels (4on/4off) DUPR Optional",
@@ -1899,7 +1744,7 @@
           "location": "Indoor Pickleball Courts"
         },
         {
-          "id": "saturday-19-253",
+          "id": "saturday-26-194",
           "startTime": "9:00 PM",
           "endTime": "10:30 PM",
           "title": "Pickleball Open Play: All Levels Drill Session: Bring Your Own Partner",
@@ -1907,13 +1752,13 @@
           "location": "Indoor Pickleball Courts"
         }
       ],
-      "header": "SATURDAY 19"
+      "header": "SATURDAY 26"
     }
   ],
   "_source": "github-actions-scraper",
   "_debug": {
-    "serverTime": "2026-12-06T14:10:05.367Z",
-    "calculatedNextSunday": "2026-12-13T14:10:05.367Z",
+    "serverTime": "2026-12-13T19:42:29.715Z",
+    "calculatedNextSunday": "2026-12-20T19:42:29.715Z",
     "daysUntilNextSunday": 7
   }
 }
